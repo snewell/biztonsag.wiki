@@ -11,7 +11,7 @@ special cases), you can use the `Manual Method`_ that's described below.
 
     #include <biztonsag/wrapped.hpp>
 
-    BTSHN_MAKE_WRAPPED(int, Foo);
+    BTSHN_MAKE_WRAPPED(Foo, int);
 
 That's it.  You'll have a type called :code:`Foo` that's backed by an
 :code:`int`.  You can access the underlying value with either

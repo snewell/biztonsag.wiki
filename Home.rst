@@ -28,9 +28,9 @@ with biztonsag would look this like:
 
 .. code:: C++
 
-    BTSHN_MAKE_WRAPPED(int, Width);
-    BTSHN_MAKE_WRAPPED(int, Height);
-    BTSHN_MAKE_WRAPPED(int, Area);
+    BTSHN_MAKE_WRAPPED(Width. int);
+    BTSHN_MAKE_WRAPPED(Height. int);
+    BTSHN_MAKE_WRAPPED(Area. int);
 
     Area rectangle_area(Width width, Height height) {
         return Area{(*width) * (*height)};
